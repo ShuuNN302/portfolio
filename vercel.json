@@ -1,0 +1,17 @@
+{
+  "redirects": [
+    {
+      "source": "/((?!portfolio\\.pdf$).*)",
+      "destination": "/portfolio.pdf",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/portfolio.pdf",
+      "headers": [
+        { "key": "Content-Disposition", "value": "inline; filename=\"VO-DANG-HONG-DUC_Portfolio.pdf\"" }
+      ]
+    }
+  ]
+}
